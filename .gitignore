@@ -1,0 +1,37 @@
+
+# Ignore build directory
+build/
+build*/
+build/*
+
+# Ignore tests build directory
+tests/build/
+
+# Data files
+data/
+data/*
+
+# VS Code directory
+.vscode/
+.vscode/*
+
+# DS Store
+.DS_Store
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+*.db
+
+# Node
+node_modules/
+node_bin/
+frontend_app/dist/
+
+# Logs
+*.log
+
+# Gemini agent files
+.gemini/

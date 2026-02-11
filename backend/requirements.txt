@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+sentence-transformers==2.5.1
+requests==2.31.0
+pandas==2.2.1
+numpy==1.26.4
+msgpack==1.0.8
