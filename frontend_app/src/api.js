@@ -10,9 +10,11 @@ export async function healthCheck() {
     }
 }
 
-export async function ingestDocument(file) {
+export async function ingestDocuments(files) {
     const formData = new FormData();
-    formData.append("file", file);
+    for (const file of files) {
+        formData.append("files", file);
+    }
 
     const res = await fetch(`${API_BASE}/ingest`, {
         method: "POST",
@@ -38,4 +40,15 @@ export async function search(query, topK = 5) {
         throw new Error(err.detail || "Search failed");
     }
     return await res.json();
+}
+
+export async function getDocuments() {
+    try {
+        const res = await fetch(`${API_BASE}/documents`);
+        const data = await res.json();
+        return data.documents || [];
+    } catch (e) {
+        console.error("Failed to fetch documents:", e);
+        return [];
+    }
 }

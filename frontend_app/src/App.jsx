@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import Layout from './Layout';
 import IngestionView from './IngestionView';
 import SearchView from './SearchView';
+import LibraryView from './LibraryView';
 import { healthCheck } from './api';
 
 function App() {
@@ -24,6 +25,7 @@ function App() {
 
       {activeTab === 'ingestion' && <IngestionView />}
       {activeTab === 'search' && <SearchView />}
+      {activeTab === 'library' && <LibraryView />}
     </Layout>
   );
 }
